@@ -1,0 +1,49 @@
+:root {
+  /* === Colors === */
+  --primary: #008080;
+  --primary-dark: #006666;
+  --secondary: #C0C0C0;
+  --surface: #C0C0C0;
+  --surface-dark: #A0A0A0;
+  --text: #000000;
+  --text-secondary: #404040;
+  --highlight: #000080;
+  --highlight-text: #FFFFFF;
+  --success: #16A34A;
+  --warning: #D97706;
+  --danger: #DC2626;
+  --desktop: #008080;
+
+  /* === Borders (Win95 beveled) === */
+  --border-lightest: #FFFFFF;
+  --border-light: #DFDFDF;
+  --border-dark: #808080;
+  --border-darkest: #404040;
+
+  /* === Title bar === */
+  --titlebar-active: linear-gradient(90deg, #000080, #1084D0);
+  --titlebar-inactive: linear-gradient(90deg, #808080, #B0B0B0);
+  --titlebar-text: #FFFFFF;
+
+  /* === Typography === */
+  --font-display: 'Silkscreen', cursive;
+  --font-body: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  --text-xs: 11px;
+  --text-sm: 12px;
+  --text-base: 14px;
+  --text-lg: 16px;
+  --text-xl: 20px;
+  --text-2xl: 24px;
+  --text-3xl: 32px;
+
+  /* === Spacing === */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+}

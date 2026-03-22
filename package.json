@@ -1,0 +1,14 @@
+{
+  "name": "claude-plan-ui",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Browse and explore your Claude Code plans in a vintage Win95 UI",
+  "scripts": {
+    "dev": "concurrently -n api,web -c blue,green \"pnpm --filter @claude-plan-ui/api dev\" \"pnpm --filter @claude-plan-ui/web dev\"",
+    "build": "pnpm --filter @claude-plan-ui/web build",
+    "start": "pnpm --filter @claude-plan-ui/api start"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
